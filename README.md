@@ -1,6 +1,15 @@
-## Welcome to my GitHub Portfolio
+<h1 align="center">Karl Schmitt</h1>
+<p align="center">
+  Below is an overview of the projects I have worked on in my professional and educational career.
+</p>
 
-Below is an overview of the projects I have worked on in my professional and educational career.
+---
+
+![Silent speech recognition from surface EMG](projects/emg/poster/short/emg_short.png)
+
+<a href="projects/emg/poster/full/emg_2026-12-18_2150.png"><img src="projects/emg/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; *work in progress &mdash; private repo*
+
+---
 
 ![Training dynamics of tabular foundation models](projects/gr/poster/short/gr_short.png)
 
@@ -14,7 +23,7 @@ Below is an overview of the projects I have worked on in my professional and edu
 
 ---
 
-![Replacing agent reasoning with memory retrieval](projects/memact/poster/short/memact_short.png)
+![Optimizing agent schemes for structured workflows](projects/memact/poster/short/memact_short.png)
 
 <a href="projects/memact/poster/full/memact_2026-12-07_0017.png"><img src="projects/memact/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; [link to repo](https://github.com/Panaconda/Distributed_ML)
 
@@ -26,11 +35,12 @@ Below is an overview of the projects I have worked on in my professional and edu
 
 ---
 
-**Variational Inference with Normalizing Flows** &mdash; Seminar on Deep Learning for Dynamical Systems | Bayesian NN, JAX  
+### Variational Inference with Normalizing Flows
+Seminar on Deep Learning for Dynamical Systems &nbsp;|&nbsp; Bayesian NN, JAX  
 [link to repo](https://github.com/muniq-ai/dsdl_seminar/tree/feature/normalizing-flows/normalizing_flows)
 
 ---
 
-## Contact
+### Contact
 Feel free to reach out if you would like to discuss my projects, I am always happy to connect!  
-[LinkedIn](https://www.linkedin.com/in/karl-schmitt-43ba39211/) • [Email](mailto:karl.schmitt@mail.de)
+[LinkedIn](https://www.linkedin.com/in/karl-schmitt-43ba39211/) &nbsp;•&nbsp; [Email](mailto:karl.schmitt@mail.de)
