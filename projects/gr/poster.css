@@ -11,7 +11,7 @@
 
 :root {
   --ink:#1a1a1a; --muted:#6e6e68; --line:#c9c9c2; --paper:#ffffff;
-  --panel:#f6f6f5; --bar:#777771; --blue:#1266d4;
+  --panel:#f6f6f5; --head:#f4f4f3; --bar:#777771; --blue:#1266d4;
 }
 
 * { box-sizing:border-box; }
@@ -26,8 +26,10 @@ body { margin:0; background:var(--paper); color:var(--ink);
           display:flex; flex-direction:column; }
 
 /* ---- type scale ------------------------------------------------------ */
+/* The title sits in a very light grey band, closed off by the rule below it. */
 h1 { font-size:62px; font-weight:700; text-align:center;
-     margin:4px 0 32px; letter-spacing:-.01em; }
+     margin:4px 0 0; padding:26px 40px 30px; background:var(--head);
+     letter-spacing:-.01em; }
 hr { border:0; border-top:1px solid #2a2a26; margin:0; }
 .seclabel { font-size:24px; letter-spacing:.2em; margin:20px 0 13px; }
 

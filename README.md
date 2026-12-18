@@ -1,7 +1,6 @@
-<h1 align="center">Karl Schmitt</h1>
-<p align="center">
-  Below is an overview of the projects I have worked on in my professional and educational career.
-</p>
+# Karl Schmitt
+
+Below is an overview of the projects I have worked on in my professional and educational career.
 
 <br>
 
@@ -12,7 +11,7 @@
 
 ![Silent speech recognition from surface EMG](projects/emg/poster/short/emg_short.png)
 
-<a href="projects/emg/poster/full/emg_2026-12-18_2150.png"><img src="projects/emg/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; *work in progress &mdash; private repo*
+<a href="projects/emg/poster/full/emg_2026-12-18_2200.png"><img src="projects/emg/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; *work in progress &mdash; private repo*
 
 <br>
 <br>
@@ -24,7 +23,7 @@
 
 ![Training dynamics of tabular foundation models](projects/gr/poster/short/gr_short.png)
 
-<a href="projects/gr/poster/full/gr_2026-12-07_0127.png"><img src="projects/gr/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; [link to repo](https://github.com/karschmi/gr_pfn_trajectory)
+<a href="projects/gr/poster/full/gr_2026-12-18_2200.png"><img src="projects/gr/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; [link to repo](https://github.com/karschmi/gr_pfn_trajectory)
 
 <br>
 <br>
@@ -48,7 +47,7 @@
 
 ![Optimizing agent schemes for structured workflows](projects/memact/poster/short/memact_short.png)
 
-<a href="projects/memact/poster/full/memact_2026-12-07_0017.png"><img src="projects/memact/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; [link to repo](https://github.com/Panaconda/Distributed_ML)
+<a href="projects/memact/poster/full/memact_2026-12-18_2200.png"><img src="projects/memact/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; [link to repo](https://github.com/Panaconda/Distributed_ML)
 
 <br>
 <br>
@@ -60,7 +59,7 @@
 
 ![Detecting movement events from IMU data](projects/imu/poster/short/imu_short.png)
 
-<a href="projects/imu/poster/full/imu_2026-12-07_0030.png"><img src="projects/imu/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; [link to repo](https://github.com/Panaconda/Movement-Event-Detection-Algorithm)
+<a href="projects/imu/poster/full/imu_2026-12-18_2200.png"><img src="projects/imu/poster/see_more.png" width="250" alt="see more"></a> &nbsp;|&nbsp; [link to repo](https://github.com/Panaconda/Movement-Event-Detection-Algorithm)
 
 <br>
 <br>
