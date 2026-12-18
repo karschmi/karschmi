@@ -1,0 +1,55 @@
+<title>Optimizing Agent Schemes for Structured Workflows</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+  /* ---- key-idea poster: one headline, one diagram ---- */
+  .wholine { text-align:center; font-size:48px; color:#3a3a35; line-height:1.35;
+             margin:36px 0 0; }
+  figure { margin:24px 0 0; }
+  figure svg { display:block; width:100%; height:auto; }
+</style>
+
+<div class="poster">
+  <h1>Optimizing Agent Schemes for Structured Workflows</h1>
+  <hr>
+
+  <div class="wholine">I researched how to improve performance and reduce costs
+  of agentic systems for structured workflows.</div>
+
+  <figure>
+    <svg viewBox="0 0 1500 570">
+      <!-- row separator -->
+      <path d="M40 290 H1460" fill="none" stroke="#c9c9c2" stroke-width="3" stroke-dasharray="16 12"/>
+
+      <!-- row 1: reasoning baseline -->
+      <text x="40" y="130" font-size="38" font-weight="700">Reasoning</text>
+      <text x="40" y="176" font-size="38" font-weight="700">Baseline</text>
+      <rect x="320" y="85" width="250" height="110" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+      <text x="445" y="152" font-size="30" text-anchor="middle">Context</text>
+      <text x="610" y="150" font-size="50" text-anchor="middle" fill="#3c3c38">&#8594;</text>
+      <ellipse cx="880" cy="140" rx="230" ry="95" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+      <text x="880" y="153" font-size="36" text-anchor="middle">Reasoning Step</text>
+      <text x="1165" y="150" font-size="50" text-anchor="middle" fill="#3c3c38">&#8594;</text>
+      <rect x="1220" y="85" width="220" height="110" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+      <text x="1330" y="152" font-size="30" text-anchor="middle">Act</text>
+
+      <!-- row 2: our scheme -->
+      <text x="40" y="435" font-size="38" font-weight="700" fill="#1a1a1a">Our Scheme</text>
+      <rect x="320" y="365" width="250" height="110" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+      <text x="445" y="432" font-size="30" text-anchor="middle">Context</text>
+      <text x="610" y="430" font-size="50" text-anchor="middle" fill="#3c3c38">&#8594;</text>
+      <ellipse cx="880" cy="380" rx="140" ry="45" fill="#fff" stroke="#1a1a1a" stroke-width="6"/>
+      <path d="M740 380 V445 C740 478 800 495 880 495 C960 495 1020 478 1020 445 V380"
+            fill="#fff" stroke="#1a1a1a" stroke-width="6"/>
+      <path d="M740 415 C740 448 800 465 880 465 C960 465 1020 448 1020 415"
+            fill="none" stroke="#1a1a1a" stroke-width="6"/>
+      <circle cx="1030" cy="440" r="60" fill="none" stroke="#1a1a1a" stroke-width="7"/>
+      <path d="M1072 482 L1120 530" fill="none" stroke="#1a1a1a" stroke-width="7"/>
+      <text x="880" y="548" font-size="30" text-anchor="middle" fill="#1a1a1a">VDB of past trajectories</text>
+      <text x="1150" y="388" font-size="26" text-anchor="middle" fill="#6e6e68">retrieve</text>
+      <text x="1165" y="430" font-size="50" text-anchor="middle" fill="#3c3c38">&#8594;</text>
+      <rect x="1220" y="365" width="220" height="110" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+      <text x="1330" y="432" font-size="30" text-anchor="middle">Act</text>
+    </svg>
+  </figure>
+
+</div>

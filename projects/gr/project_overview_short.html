@@ -1,0 +1,96 @@
+<title>Training Dynamics of Tabular Foundation Models</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+  /* ---- key-idea poster: one headline, one diagram ---- */
+  .wholine { text-align:center; font-size:48px; color:#3a3a35; line-height:1.35;
+             margin:36px 0 0; }
+  figure { margin:24px 0 0; }
+  figure svg { display:block; width:100%; height:auto; }
+</style>
+
+<div class="poster">
+  <h1>Training Dynamics of Tabular Foundation Models</h1>
+  <hr>
+
+  <div class="wholine">I research what a tabular foundation model learns at which
+  point of its pretraining, and which parts of its synthetic prior drive it.</div>
+
+  <figure>
+    <svg viewBox="0 0 1500 640">
+
+      <!-- row 1: the checkpoints along pretraining -->
+      <text x="40" y="130" font-size="38">Pretraining</text>
+      <text x="40" y="176" font-size="38">Checkpoints</text>
+
+      <path d="M330 150 H1448" fill="none" stroke="#1a1a1a" stroke-width="5"/>
+      <path d="M1448 136 L1476 150 L1448 164 Z" fill="#1a1a1a"/>
+      <circle cx="345" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="371" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="401" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="440" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="492" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="568" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="684" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="862" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="1120" cy="150" r="11" fill="#1a1a1a"/>
+      <circle cx="1420" cy="150" r="11" fill="#1a1a1a"/>
+
+      <!-- every checkpoint drops into the same evaluation -->
+      <g stroke="#c9c9c2" stroke-width="3" stroke-dasharray="12 10">
+        <path d="M345 165 V265"/>
+        <path d="M371 165 V265"/>
+        <path d="M401 165 V265"/>
+        <path d="M440 165 V265"/>
+        <path d="M492 165 V265"/>
+        <path d="M568 165 V265"/>
+        <path d="M684 165 V265"/>
+        <path d="M862 165 V265"/>
+        <path d="M1120 165 V265"/>
+        <path d="M1420 165 V265"/>
+      </g>
+
+      <!-- row 2: one frozen benchmark, shared by every checkpoint -->
+      <text x="40" y="328" font-size="38">Benchmarks</text>
+
+      <rect x="330" y="270" width="1146" height="90" rx="10"
+            fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+
+      <g stroke="#c9c9c2" stroke-width="3" stroke-dasharray="12 10">
+        <path d="M345 362 V405"/>
+        <path d="M371 362 V405"/>
+        <path d="M401 362 V405"/>
+        <path d="M440 362 V405"/>
+        <path d="M492 362 V405"/>
+        <path d="M568 362 V405"/>
+        <path d="M684 362 V405"/>
+        <path d="M862 362 V405"/>
+        <path d="M1120 362 V405"/>
+        <path d="M1420 362 V405"/>
+      </g>
+
+      <!-- row 3: the resulting trajectory -->
+      <text x="40" y="480" font-size="38">Performance</text>
+      <text x="40" y="526" font-size="38">Trajectory</text>
+
+      <path d="M330 405 V585 H1476" fill="none" stroke="#1a1a1a" stroke-width="4"/>
+
+      <polyline points="345,420 371,483 401,513 440,531 492,541 568,548 684,552 862,555 1120,557 1420,558"
+                fill="none" stroke="#1a1a1a" stroke-width="6"/>
+      <g fill="#1a1a1a">
+        <circle cx="345" cy="420" r="9"/>
+        <circle cx="371" cy="483" r="9"/>
+        <circle cx="401" cy="513" r="9"/>
+        <circle cx="440" cy="531" r="9"/>
+        <circle cx="492" cy="541" r="9"/>
+        <circle cx="568" cy="548" r="9"/>
+        <circle cx="684" cy="552" r="9"/>
+        <circle cx="862" cy="555" r="9"/>
+        <circle cx="1120" cy="557" r="9"/>
+        <circle cx="1420" cy="558" r="9"/>
+      </g>
+
+      <text x="903" y="624" font-size="26" text-anchor="middle" fill="#6e6e68">training steps</text>
+    </svg>
+  </figure>
+
+</div>

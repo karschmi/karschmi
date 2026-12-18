@@ -1,0 +1,58 @@
+<title>Diffusion-Based Data Augmentation</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+  /* ---- key-idea poster: one headline, one diagram ---- */
+  .wholine { text-align:center; font-size:48px; color:#3a3a35; line-height:1.35;
+             margin:36px 0 0; }
+  figure { margin:24px 0 0; }
+  figure svg { display:block; width:100%; height:auto; }
+</style>
+
+<div class="poster">
+  <h1>Diffusion-Based Data Augmentation</h1>
+  <hr>
+
+  <div class="wholine">I researched how the shortage of pediatric pathology images
+  can be addressed with diffusion models.</div>
+
+  <figure>
+    <svg viewBox="0 0 2000 820">
+      <!-- row 1: base model, off-domain samples -->
+      <g transform="translate(60,146)">
+        <rect x="0" y="0" width="280" height="90" rx="12" fill="#fff" stroke="#6e6e68" stroke-width="5"/>
+        <text x="140" y="56" font-size="32" fill="#6e6e68" text-anchor="middle">Diffusion model</text>
+      </g>
+      <text x="390" y="200" font-size="54" text-anchor="middle" fill="#3c3c38">&#8594;</text>
+      <g opacity=".65">
+        <rect x="454" y="60" width="262" height="262" fill="#fff" stroke="#b8b8b2" stroke-width="4"/>
+        <image href="assets/base_1.png" x="465" y="71" width="240" height="240" preserveAspectRatio="xMidYMid slice"/>
+        <rect x="740" y="60" width="262" height="262" fill="#fff" stroke="#b8b8b2" stroke-width="4"/>
+        <image href="assets/base_2.png" x="751" y="71" width="240" height="240" preserveAspectRatio="xMidYMid slice"/>
+        <rect x="1026" y="60" width="262" height="262" fill="#fff" stroke="#b8b8b2" stroke-width="4"/>
+        <image href="assets/base_3.png" x="1037" y="71" width="240" height="240" preserveAspectRatio="xMidYMid slice"/>
+      </g>
+
+      <!-- fine-tune step -->
+      <path d="M200 250 V480" fill="none" stroke="#1a1a1a" stroke-width="6"/>
+      <path d="M200 495 L182 465 M200 495 L218 465" fill="none" stroke="#1a1a1a" stroke-width="6"/>
+      <text x="235" y="400" font-size="34" font-weight="700" fill="#1a1a1a">LoRA fine-tune</text>
+      <text x="235" y="438" font-size="28" fill="#6e6e68">on a dataset of pediatric images</text>
+
+      <!-- row 2: LoRA-adapted model, pediatric samples -->
+      <g transform="translate(60,581)">
+        <rect x="0" y="0" width="280" height="100" rx="12" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+        <text x="140" y="44" font-size="30" font-weight="700" text-anchor="middle" fill="#1a1a1a">Diffusion model</text>
+        <text x="140" y="80" font-size="28" font-weight="700" text-anchor="middle" fill="#1a1a1a">+ LoRA</text>
+      </g>
+      <text x="390" y="640" font-size="54" text-anchor="middle" fill="#3c3c38">&#8594;</text>
+      <rect x="454" y="500" width="262" height="262" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+      <image href="assets/lora_1.png" x="465" y="511" width="240" height="240" preserveAspectRatio="xMidYMid slice"/>
+      <rect x="740" y="500" width="262" height="262" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+      <image href="assets/lora_2.png" x="751" y="511" width="240" height="240" preserveAspectRatio="xMidYMid slice"/>
+      <rect x="1026" y="500" width="262" height="262" fill="#fff" stroke="#1a1a1a" stroke-width="5"/>
+      <image href="assets/lora_3.png" x="1037" y="511" width="240" height="240" preserveAspectRatio="xMidYMid slice"/>
+      <text x="1350" y="642" font-size="30" font-weight="700">synthesize pediatric images</text>
+    </svg>
+  </figure>
+
+</div>

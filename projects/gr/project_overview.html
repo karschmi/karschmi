@@ -1,0 +1,168 @@
+<title>Training Dynamics of Tabular Foundation Models</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+  /* the result reads at subheader size, as on the other posters */
+  .conclusion { font-size:38px; }
+  /* the two halves of the study, side by side */
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:54px;
+         margin:14px 0 28px; align-items:stretch; }
+  .two .pbody { justify-content:center; padding:22px 28px 28px; }
+
+  /* ---- svg, authored for a 1040 u canvas shown ~1:1 ---- */
+  .axis   { stroke:#8e8c86; stroke-width:1.8; fill:none; }
+  .ck     { fill:#3c3c38; }
+  .box    { fill:#ffffff; stroke:#bdbbb4; stroke-width:1.2; }
+  .head   { fill:#ebebe8; stroke:#bdbbb4; stroke-width:1.2; }
+  .cell   { stroke:#dedcd6; stroke-width:1; }
+  .mark   { fill:none; stroke:var(--blue); stroke-width:1.8; }
+  .curve  { fill:none; stroke:#3c3c38; stroke-width:2.4; }
+  .arrow2 { font-size:38px; fill:#3c3c38; text-anchor:middle; }
+
+  .prior  { fill:#ffffff; stroke:var(--blue); stroke-width:1.8; }
+  .priort { font-size:23px; text-anchor:middle; }
+  .fan    { fill:none; stroke:#9a988f; stroke-width:1.4; }
+  .grp    { fill:#edede9; }
+  .glab   { font-size:16px; letter-spacing:.14em; fill:#6e6e68; }
+  .chip   { fill:#ffffff; stroke:#bdbbb4; stroke-width:1.2; }
+  .chipt  { font-size:20px; text-anchor:middle; }
+  .slab   { font-size:19px; fill:#3a3a35; }
+  .base   { stroke:#c9c7c0; stroke-width:1.2; }
+  .spark  { fill:none; stroke:#3c3c38; stroke-width:2.2; }
+</style>
+
+<div class="poster">
+  <h1>Training Dynamics of Tabular Foundation Models</h1>
+  <hr>
+
+  <div class="seclabel">APPROACH</div>
+
+  <div class="two">
+
+    <div class="panel">
+      <div class="ptop"><b>Analyze and Group the Synthetic Prior</b></div>
+      <div class="pbody">
+        <svg viewBox="0 0 1040 320" class="fig">
+          <rect x="0" y="118" width="186" height="84" rx="8" class="prior"/>
+          <text x="93" y="152" class="priort">Synthetic</text>
+          <text x="93" y="180" class="priort">Prior</text>
+
+          <path d="M186,160 C248,160 250,58  300,58"  class="fan"/>
+          <path d="M186,160 H300"                     class="fan"/>
+          <path d="M186,160 C248,160 250,262 300,262" class="fan"/>
+
+          <rect x="300" y="10" width="740" height="96" rx="8" class="grp"/>
+          <text x="320" y="64" class="glab">FUNCTIONS</text>
+          <g class="chip">
+            <rect x="448" y="38" width="48"  height="40" rx="4"/>
+            <rect x="512" y="38" width="68"  height="40" rx="4"/>
+            <rect x="596" y="38" width="48"  height="40" rx="4"/>
+            <rect x="660" y="38" width="88"  height="40" rx="4"/>
+            <rect x="764" y="38" width="118" height="40" rx="4"/>
+            <rect x="898" y="38" width="108" height="40" rx="4"/>
+          </g>
+          <g class="chipt">
+            <text x="472" y="65">NN</text>
+            <text x="546" y="65">Tree</text>
+            <text x="620" y="65">GP</text>
+            <text x="704" y="65">Linear</text>
+            <text x="823" y="65">Quadratic</text>
+            <text x="952" y="65">Discrete</text>
+          </g>
+
+          <rect x="300" y="116" width="740" height="88" rx="8" class="grp"/>
+          <text x="320" y="166" class="glab">GRAPH</text>
+          <g class="chip">
+            <rect x="448" y="140" width="98"  height="40" rx="4"/>
+            <rect x="562" y="140" width="78"  height="40" rx="4"/>
+            <rect x="656" y="140" width="148" height="40" rx="4"/>
+          </g>
+          <g class="chipt">
+            <text x="497" y="167">density</text>
+            <text x="601" y="167">depth</text>
+            <text x="730" y="167">hidden nodes</text>
+          </g>
+
+          <rect x="300" y="214" width="740" height="96" rx="8" class="grp"/>
+          <text x="320" y="268" class="glab">COLUMNS</text>
+          <g class="chip">
+            <rect x="448" y="242" width="128" height="40" rx="4"/>
+            <rect x="592" y="242" width="118" height="40" rx="4"/>
+            <rect x="726" y="242" width="158" height="40" rx="4"/>
+          </g>
+          <g class="chipt">
+            <text x="512" y="269"># features</text>
+            <text x="651" y="269"># classes</text>
+            <text x="805" y="269">% categorical</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="ptop"><b>Evaluate Checkpoints on Benchmarks</b></div>
+      <div class="pbody">
+        <svg viewBox="0 0 1040 320" class="fig">
+          <rect x="0" y="118" width="186" height="84" rx="8" class="prior"/>
+          <text x="93" y="152" class="priort">Saved</text>
+          <text x="93" y="180" class="priort">Checkpoints</text>
+
+          <path d="M186,160 C248,160 250,58  300,58"  class="fan"/>
+          <path d="M186,160 H300"                     class="fan"/>
+          <path d="M186,160 C248,160 250,262 300,262" class="fan"/>
+
+          <rect x="300" y="10"  width="740" height="96" rx="8" class="grp"/>
+          <rect x="300" y="116" width="740" height="88" rx="8" class="grp"/>
+          <rect x="300" y="214" width="740" height="96" rx="8" class="grp"/>
+
+          <text x="320" y="64" class="slab">TabArena</text>
+          <line x1="450" y1="96" x2="1006" y2="96" class="base"/>
+          <polyline points="460,28 496,58 538,72 592,80 664,85 762,88 882,89 1000,90" class="spark"/>
+          <g class="ck">
+            <circle cx="460" cy="28" r="4"/>
+            <circle cx="496" cy="58" r="4"/>
+            <circle cx="538" cy="72" r="4"/>
+            <circle cx="592" cy="80" r="4"/>
+            <circle cx="664" cy="85" r="4"/>
+            <circle cx="762" cy="88" r="4"/>
+            <circle cx="882" cy="89" r="4"/>
+            <circle cx="1000" cy="90" r="4"/>
+          </g>
+          <text x="320" y="166" class="slab">TALENT</text>
+          <line x1="450" y1="196" x2="1006" y2="196" class="base"/>
+          <polyline points="460,132 496,150 538,162 592,170 664,176 762,181 882,185 1000,189" class="spark"/>
+          <g class="ck">
+            <circle cx="460" cy="132" r="4"/>
+            <circle cx="496" cy="150" r="4"/>
+            <circle cx="538" cy="162" r="4"/>
+            <circle cx="592" cy="170" r="4"/>
+            <circle cx="664" cy="176" r="4"/>
+            <circle cx="762" cy="181" r="4"/>
+            <circle cx="882" cy="185" r="4"/>
+            <circle cx="1000" cy="189" r="4"/>
+          </g>
+          <text x="320" y="268" class="slab">BeyondArena</text>
+          <line x1="450" y1="300" x2="1006" y2="300" class="base"/>
+          <polyline points="460,232 496,262 538,276 592,284 664,288 762,287 882,282 1000,275" class="spark"/>
+          <g class="ck">
+            <circle cx="460" cy="232" r="4"/>
+            <circle cx="496" cy="262" r="4"/>
+            <circle cx="538" cy="276" r="4"/>
+            <circle cx="592" cy="284" r="4"/>
+            <circle cx="664" cy="288" r="4"/>
+            <circle cx="762" cy="287" r="4"/>
+            <circle cx="882" cy="282" r="4"/>
+            <circle cx="1000" cy="275" r="4"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+  </div>
+
+  <hr>
+
+  <div class="seclabel">RESULT</div>
+  <div class="conclusion">
+    Work in progress (as of December 2026)
+  </div>
+</div>
