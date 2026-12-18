@@ -2,6 +2,8 @@
 
 Below is an overview of the projects I have worked on in my professional and educational career.
 
+[LinkedIn](https://www.linkedin.com/in/karl-schmitt-43ba39211/)
+
 ---
 
 <img src="projects/emg/poster/short/emg_short.png" width="560" alt="Silent speech recognition from surface EMG">
@@ -37,9 +39,3 @@ Below is an overview of the projects I have worked on in my professional and edu
 ### Variational Inference with Normalizing Flows
 Seminar on Deep Learning for Dynamical Systems &nbsp;|&nbsp; Bayesian NN, JAX  
 [link to repo](https://github.com/muniq-ai/dsdl_seminar/tree/feature/normalizing-flows/normalizing_flows)
-
----
-
-### Contact
-Feel free to reach out if you would like to discuss my projects, I am always happy to connect!  
-[LinkedIn](https://www.linkedin.com/in/karl-schmitt-43ba39211/) &nbsp;•&nbsp; [Email](mailto:karl.schmitt@mail.de)
